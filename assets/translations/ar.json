@@ -1,0 +1,11 @@
+{
+  "LoginToYourAccount": "سجل الدخول إلى حسابك",
+  "LoginSuccess": "تم تسجيل الدخول بنجاح",
+  "welcome": "سعيدون برؤيتك مجددًا!",
+  "UserName": "اسم المستخدم",
+  "EnterName": "أدخل اسم المستخدم",
+  "password": "كلمة المرور",
+  "EnterPass": "أدخل كلمة المرور",
+  "buttonLogin": "تسجيل الدخول",
+  "changeLang" : "غير اللغة"
+}

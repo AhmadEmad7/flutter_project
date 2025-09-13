@@ -1,0 +1,11 @@
+{
+  "LoginToYourAccount": "Login to your account",
+  "LoginSuccess" : "Login Success",
+  "welcome" : "It's Great To See You Again",
+  "UserName" : "User Name",
+  "EnterName" : "Enter your Username",
+  "password" : "Password",
+  "EnterPass" : "Enter Your Password",
+  "buttonLogin": "Login",
+  "changeLang" : "Change Language"
+}
